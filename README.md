@@ -15,7 +15,7 @@ An editorial, dark-mode portfolio for selected work, experience, skills, certifi
 
 </div>
 
----
+
 
 <div align="center">
 
